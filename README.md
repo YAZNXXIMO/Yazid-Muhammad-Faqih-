@@ -1,14 +1,6 @@
-<div align="center">
-
-# Halo, saya Yazid Muhammad Faqih 👋
-
-### [Profesi atau bidang yang sedang ditekuni]
-
-[Kalimat singkat tentang diri Anda dan hal yang ingin Anda bangun.]
-
-[LinkedIn](https://www.linkedin.com/in/username) · [Portofolio](https://example.com) · [Email](mailto:email@example.com)
-
-</div>
+<p align="center">
+  <a href="https://githubcard.com/YAZNXXIMO/card?utm_source=github&amp;utm_medium=readme&amp;template=pro-terminal"><img src="https://githubcard.com/YAZNXXIMO.svg?template=pro-terminal" alt="GitHub profile card" width="600" /></a>
+</p>
 
 ---
 
